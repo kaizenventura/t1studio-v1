@@ -1,0 +1,59 @@
+{
+  "tickets": [
+    {
+      "id": "7888d1f0-1910-49de-b77d-d08022242922",
+      "userId": "1394982497544044637",
+      "subject": "I need help",
+      "status": "deleted",
+      "createdAt": "2026-07-12T11:37:10.212Z",
+      "updatedAt": "2026-07-12T11:37:59.218Z",
+      "messages": [
+        {
+          "id": "592e8010-1836-4a52-9e8e-635710718cb4",
+          "sender": "user",
+          "senderId": "1394982497544044637",
+          "text": "hello",
+          "createdAt": "2026-07-12T11:37:10.212Z"
+        },
+        {
+          "id": "76ef43f4-16fa-4a52-ba15-12f2a301229a",
+          "sender": "admin",
+          "senderId": "1394982497544044637",
+          "text": "Hi",
+          "createdAt": "2026-07-12T11:37:22.061Z"
+        },
+        {
+          "id": "1c3669dc-1c06-4f36-b958-bd42a569a3b6",
+          "sender": "user",
+          "senderId": "1394982497544044637",
+          "text": "Hello sir how r u",
+          "createdAt": "2026-07-12T11:37:29.627Z"
+        },
+        {
+          "id": "df62ac48-54f6-4a42-951f-6448e52e7d2f",
+          "sender": "admin",
+          "senderId": "1394982497544044637",
+          "text": "im good what u need",
+          "createdAt": "2026-07-12T11:37:38.101Z"
+        }
+      ]
+    },
+    {
+      "id": "3782c763-f4ed-45b5-b404-9e82da05e27b",
+      "userId": "1394982497544044637",
+      "subject": "I need help",
+      "status": "deleted",
+      "createdAt": "2026-07-12T11:38:05.710Z",
+      "updatedAt": "2026-07-12T11:38:12.701Z",
+      "messages": [
+        {
+          "id": "d3d46332-d9ef-49e5-89b4-86836b15f569",
+          "sender": "user",
+          "senderId": "1394982497544044637",
+          "text": "aSDaS",
+          "createdAt": "2026-07-12T11:38:05.710Z"
+        }
+      ]
+    }
+  ]
+}

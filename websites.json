@@ -1,0 +1,105 @@
+{
+  "websites": [
+    {
+      "id": "4ab9a6ad-034c-4639-9d1c-eacbec7f5a51",
+      "ownerId": "1394982497544044637",
+      "gangName": "GRPL",
+      "logoLink": "https://files.catbox.moe/lwmhh7.png",
+      "bannerLink": "https://files.catbox.moe/at905.png",
+      "themeColor": "#D4A72C",
+      "templateId": "collective",
+      "members": {
+        "patrona": [
+          "1394982497544044637"
+        ],
+        "og": [
+          "847035785387048960"
+        ],
+        "prospects": [
+          "1338160267066081362"
+        ]
+      },
+      "profiles": {
+        "1394982497544044637": {
+          "id": "1394982497544044637",
+          "name": "Anti Garapal",
+          "username": "szm.grpl",
+          "avatar": "https://cdn.discordapp.com/guilds/1419743897919295631/users/1394982497544044637/avatars/2d8ab0ebfcad8f985f0fc1e0e6fbf249.png?size=256",
+          "banner": "https://cdn.discordapp.com/banners/1394982497544044637/a_cc839c734f7f41f803c779e0118618eb.png?size=1024",
+          "roles": [
+            "1420010441794392096",
+            "1442762243660841003"
+          ]
+        },
+        "847035785387048960": {
+          "id": "847035785387048960",
+          "name": "Swabero",
+          "username": "somiwho_o",
+          "avatar": "https://cdn.discordapp.com/avatars/847035785387048960/138a2a1f5e9dddde15d0d22f53abf3c1.png?size=256",
+          "banner": "https://cdn.discordapp.com/banners/847035785387048960/a_1a1f0be60795145dbebdbb528ed7763e.png?size=1024",
+          "roles": [
+            "1420010441794392096",
+            "1420004897222426639"
+          ]
+        },
+        "1338160267066081362": {
+          "id": "1338160267066081362",
+          "name": "Astra",
+          "username": "aev.9271",
+          "avatar": "https://cdn.discordapp.com/avatars/1338160267066081362/679f2f81d7b8b9324cf1817bd9610453.png?size=256",
+          "banner": null,
+          "roles": [
+            "1419754525128003584",
+            "1442762243660841003",
+            "1521558090380611724",
+            "1497868667868676156"
+          ]
+        }
+      },
+      "design": {
+        "fontFamily": "Outfit",
+        "textAlign": "left",
+        "contentWidth": 1180,
+        "heroHeight": 58,
+        "logoSize": 116,
+        "titleSize": 82,
+        "cardRadius": 20,
+        "cardGap": 16,
+        "cardPadding": 16,
+        "avatarSize": 92,
+        "backgroundColor": "#07090D",
+        "cardColor": "#11151D",
+        "textColor": "#F7F8FA",
+        "mutedColor": "#8E96A5",
+        "shadow": "strong",
+        "cardStyle": "Modern",
+        "animation": "Slide Up",
+        "animationSpeed": 650,
+        "animationDelay": 80,
+        "hoverEffect": "Lift",
+        "sectionOrder": [
+          "patrona",
+          "og",
+          "prospects"
+        ],
+        "memberOrder": {
+          "patrona": [
+            "1394982497544044637"
+          ],
+          "og": [
+            "847035785387048960"
+          ],
+          "prospects": [
+            "1338160267066081362"
+          ]
+        },
+        "hiddenSections": [],
+        "lockedSections": []
+      },
+      "slug": "grpl",
+      "status": "published",
+      "createdAt": "2026-07-12T10:52:11.397Z",
+      "updatedAt": "2026-07-12T10:52:11.397Z"
+    }
+  ]
+}

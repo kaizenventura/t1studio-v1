@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="T1 Studio — clean, modern website templates and tools." />
+  <title>T1 Studio</title>
+  <link rel="icon" type="image/png" href="https://files.catbox.moe/tzunnr.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="/tailwind-config.js"></script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="min-h-screen antialiased selection:bg-primary/20">
+  <header class="fixed inset-x-0 top-0 z-50 border-b bg-background/85 backdrop-blur-xl">
+    <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <a href="#home" class="flex items-center gap-3" data-public-route="home" aria-label="T1 Studio home">
+        <img src="https://files.catbox.moe/tzunnr.png" alt="T1 Studio logo" class="h-9 w-9 object-contain" />
+        <span class="hidden text-sm font-semibold tracking-tight sm:block">T1 Studio</span>
+      </a>
+      <nav class="hidden items-center gap-7 md:flex" aria-label="Main navigation">
+        <a href="#home" class="nav-link active text-sm font-medium" data-public-route="home">Home</a>
+        <a href="#templates" class="nav-link text-sm text-muted-foreground" data-public-route="templates">Templates</a>
+        <a href="#faq" class="nav-link text-sm text-muted-foreground" data-public-route="faq">FAQ</a>
+        <a href="#about" class="nav-link text-sm text-muted-foreground" data-public-route="about">About</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" class="icon-button" aria-label="Toggle theme">
+          <i data-lucide="moon" class="h-4 w-4 dark:hidden"></i>
+          <i data-lucide="sun" class="hidden h-4 w-4 dark:block"></i>
+        </button>
+        <a href="https://discord.gg/t1software" target="_blank" rel="noopener noreferrer" class="hidden h-9 items-center gap-2 rounded-md border bg-card px-3 text-sm font-medium transition hover:bg-muted sm:inline-flex">
+          <i data-lucide="message-circle" class="h-4 w-4"></i>Discord
+        </a>
+        <button class="primary-button h-9 px-3" data-enter-app>Panel <i data-lucide="arrow-right" class="h-4 w-4"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-16">
+    <section id="homeView" class="page-view active">
+      <div class="relative overflow-hidden">
+        <div class="grid-pattern pointer-events-none absolute inset-0 opacity-60"></div>
+        <div class="relative mx-auto grid min-h-[calc(100vh-4rem)] max-w-7xl items-center gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[1.02fr_.98fr] lg:px-8">
+          <div class="max-w-2xl reveal-up">
+            <div class="mb-6 inline-flex items-center gap-2 rounded-full border bg-card/80 px-3 py-1.5 text-xs font-medium text-muted-foreground shadow-sm">
+              <span class="h-1.5 w-1.5 rounded-full bg-primary"></span>Minimal tools. Better websites.
+            </div>
+            <h1 class="max-w-3xl text-4xl font-bold tracking-[-0.04em] sm:text-5xl lg:text-7xl">Create your website <span class="text-muted-foreground">without the clutter.</span></h1>
+            <p class="mt-6 max-w-xl text-base leading-7 text-muted-foreground sm:text-lg">A clean starting point for modern websites, templates, demos, and simple publishing tools.</p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <button class="primary-button h-11 px-5" data-enter-app>Create Website <i data-lucide="sparkles" class="h-4 w-4"></i></button>
+              <a href="https://discord.gg/t1software" target="_blank" rel="noopener noreferrer" class="secondary-button h-11 px-5">Join Discord <i data-lucide="external-link" class="h-4 w-4"></i></a>
+            </div>
+            <div class="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm text-muted-foreground">
+              <span class="inline-flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-primary"></i>Minimal interface</span>
+              <span class="inline-flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-primary"></i>Light and dark mode</span>
+              <span class="inline-flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-primary"></i>Responsive layout</span>
+            </div>
+          </div>
+          <div class="relative reveal-up delay-1">
+            <div class="absolute -inset-8 -z-10 rounded-full bg-primary/10 blur-3xl"></div>
+            <div class="overflow-hidden rounded-2xl border bg-card shadow-soft float-card">
+              <div class="flex items-center justify-between border-b px-4 py-3">
+                <div class="flex items-center gap-2"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+                <div class="rounded-md bg-muted px-3 py-1 text-[11px] text-muted-foreground">t1studio</div>
+              </div>
+              <div class="discord-widget-wrap" data-guild-id="1419743897919295631" data-widget-api="https://discordapp.com/api/guilds/1419743897919295631/widget.json">
+                <iframe src="https://discordapp.com/widget?id=1419743897919295631&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts" title="T1 Software Discord server"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="publicFooter"></div>
+    </section>
+
+
+    <section id="faqView" class="page-view">
+      <div class="mx-auto min-h-[calc(100vh-4rem)] max-w-4xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+        <div class="reveal-up text-center">
+          <p class="text-sm font-semibold text-primary">FAQ</p>
+          <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Frequently Asked Questions</h1>
+          <p class="mx-auto mt-4 max-w-2xl text-sm leading-6 text-muted-foreground sm:text-base">Learn more about T1 Studio, how the website works, and what you can create.</p>
+        </div>
+
+        <div class="faq-list mt-10 reveal-up delay-1">
+          <details class="faq-item">
+            <summary><span>What is T1 Studio?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">T1 Studio is a simple website-building platform for creating, customizing, previewing, and publishing modern websites without unnecessary clutter.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>What can I create on this website?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">You can create a custom website, add your website details and images, choose a theme color, preview your work, and publish it from your workspace.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Do I need an account to create a website?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">Yes. Sign in through Discord to access the T1 Studio workspace and its website creation tools.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>How many websites can I create?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">Each account can currently create and manage up to two websites.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Can I edit my website after publishing it?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">Yes. Open “My Websites” in your workspace, then use the available edit or preview-and-edit controls for your published website.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Does the website support light and dark mode?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">Yes. Use the theme button in the header to switch between light and dark mode.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Is T1 Studio mobile-friendly?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">Yes. The website uses a responsive layout designed to work across desktop, tablet, and mobile screens.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Where can I get support?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">You can join the T1 Software Discord community through the Discord link on the website for help and updates.</div>
+          </details>
+          <details class="faq-item">
+            <summary><span>Who developed this website?</span><i data-lucide="chevron-down" aria-hidden="true"></i></summary>
+            <div class="faq-answer">This website was developed by <a href="https://tieronesoftware.com/" target="_blank" rel="noopener noreferrer">Tier One Software</a>.</div>
+          </details>
+        </div>
+      </div>
+      <div id="faqFooter"></div>
+    </section>
+
+
+    <section id="aboutView" class="page-view">
+      <div class="mx-auto min-h-[calc(100vh-4rem)] max-w-6xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center reveal-up">
+          <p class="text-sm font-semibold text-primary">About Us</p>
+          <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Simple tools for building better websites</h1>
+          <p class="mx-auto mt-5 max-w-2xl text-sm leading-7 text-muted-foreground sm:text-base">T1 Studio is a straightforward website-building platform created to help communities bring their identity online. We focus on a clean experience, practical customization, and an easy path from an idea to a published website.</p>
+        </div>
+
+        <div class="mt-14 grid gap-5 md:grid-cols-3 reveal-up delay-1">
+          <article class="rounded-xl border bg-card p-6 shadow-sm">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 text-primary"><i data-lucide="sparkles" class="h-5 w-5"></i></div>
+            <h2 class="mt-5 text-lg font-semibold">Our Purpose</h2>
+            <p class="mt-2 text-sm leading-6 text-muted-foreground">To make website creation feel simple and approachable, without overwhelming users with tools they do not need.</p>
+          </article>
+          <article class="rounded-xl border bg-card p-6 shadow-sm">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 text-primary"><i data-lucide="mouse-pointer-click" class="h-5 w-5"></i></div>
+            <h2 class="mt-5 text-lg font-semibold">What We Do</h2>
+            <p class="mt-2 text-sm leading-6 text-muted-foreground">We provide a focused workspace where users can add their details, personalize their design, preview their work, and publish with confidence.</p>
+          </article>
+          <article class="rounded-xl border bg-card p-6 shadow-sm">
+            <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 text-primary"><i data-lucide="shield-check" class="h-5 w-5"></i></div>
+            <h2 class="mt-5 text-lg font-semibold">What We Value</h2>
+            <p class="mt-2 text-sm leading-6 text-muted-foreground">Clarity, reliability, thoughtful design, and continuous improvement guide every part of the T1 Studio experience.</p>
+          </article>
+        </div>
+
+        <div class="mt-14 overflow-hidden rounded-2xl border bg-card reveal-up delay-2">
+          <div class="grid items-center gap-8 p-7 sm:p-10 lg:grid-cols-[1fr_auto]">
+            <div class="max-w-2xl">
+              <p class="text-sm font-semibold text-primary">Built with care</p>
+              <h2 class="mt-2 text-2xl font-semibold tracking-tight">Developed by Tier One Software</h2>
+              <p class="mt-3 text-sm leading-7 text-muted-foreground">T1 Studio was developed by Tier One Software, a team focused on building clean, useful, and dependable digital experiences.</p>
+            </div>
+            <a href="https://tieronesoftware.com/" target="_blank" rel="noopener noreferrer" class="primary-button h-10 px-4">Visit Tier One Software <i data-lucide="external-link" class="h-4 w-4"></i></a>
+          </div>
+        </div>
+      </div>
+      <div id="aboutFooter"></div>
+    </section>
+
+    <section id="templatesView" class="page-view">
+      <div class="mx-auto min-h-[calc(100vh-4rem)] max-w-7xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center reveal-up">
+          <p class="text-sm font-semibold text-primary">Templates</p>
+          <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Choose your starting design</h1>
+          <p class="mt-4 text-sm leading-6 text-muted-foreground sm:text-base">Preview either design, then use it as the real layout of your published website.</p>
+        </div>
+        <div class="template-grid mt-10 reveal-up delay-1" data-template-gallery="public"></div>
+      </div>
+      <div id="templatesFooter"></div>
+    </section>
+
+    <section id="blankView" class="page-view"><div id="blankFooter"></div></section>
+
+    <section id="appView" class="page-view">
+      <div class="flex min-h-[calc(100vh-4rem)]">
+        <aside id="appSidebar" class="w-64 shrink-0 border-r bg-card/60 p-4 max-md:hidden">
+          <div class="mb-6 flex items-center gap-3 px-2"><img src="https://files.catbox.moe/tzunnr.png" alt="T1 Studio logo" class="h-8 w-8 object-contain" /><div><p class="text-sm font-semibold">T1 Studio</p><p class="text-xs text-muted-foreground">Workspace</p></div></div>
+          <nav class="space-y-1" id="sidebarNav">
+            <button class="sidebar-link active" data-app-route="dashboard"><i data-lucide="layout-dashboard"></i>Dashboard</button>
+            <button class="sidebar-link" data-app-route="get-started"><i data-lucide="rocket"></i>Panel</button>
+            <button class="sidebar-link" data-app-route="templates"><i data-lucide="layout-template"></i>Templates</button>
+            <button class="sidebar-link" data-app-route="my-websites"><i data-lucide="panels-top-left"></i>My Websites</button>
+            <button class="sidebar-link" data-app-route="support"><i data-lucide="life-buoy"></i>Support Ticket</button>
+          </nav>
+          <button class="mt-6 flex w-full items-center gap-3 rounded-md px-3 py-2 text-sm text-muted-foreground transition hover:bg-muted hover:text-foreground" data-public-route="home"><i data-lucide="arrow-left" class="h-4 w-4"></i>Back to Home</button>
+          <button id="logoutButton" class="mt-2 flex w-full items-center gap-3 rounded-md px-3 py-2 text-sm text-muted-foreground transition hover:bg-muted hover:text-foreground"><i data-lucide="log-out" class="h-4 w-4"></i>Log out</button>
+        </aside>
+
+        <div class="min-w-0 flex-1">
+          <div class="border-b bg-card/50 p-4 md:hidden">
+            <select id="mobileAppNav" class="w-full rounded-md border bg-card px-3 py-2 text-sm">
+              <option value="dashboard">Dashboard</option><option value="get-started">Panel</option><option value="templates">Templates</option><option value="my-websites">My Websites</option><option value="support">Support Ticket</option>
+            </select>
+          </div>
+          <div class="p-4 sm:p-6 lg:p-8">
+            <div class="mx-auto max-w-6xl">
+              <div id="userBar" class="mb-6 flex items-center justify-end"></div>
+
+              <section class="app-panel active" data-panel="dashboard">
+                <div class="dashboard-heading">
+                  <div><p class="text-sm text-muted-foreground">Workspace overview</p><h1 class="text-2xl font-semibold tracking-tight">Dashboard</h1><p class="mt-2 text-sm text-muted-foreground">Track your websites and continue where you left off.</p></div>
+                  <button id="dashboardCreateWebsite" class="primary-button h-10 px-4">New Website <i data-lucide="plus" class="h-4 w-4"></i></button>
+                </div>
+
+                <div class="dashboard-stats mt-6" aria-label="Website statistics">
+                  <article class="dashboard-stat"><span class="dashboard-stat-icon"><i data-lucide="panels-top-left"></i></span><div><p>Total Websites</p><strong id="dashboardTotalWebsites">0</strong></div></article>
+                  <article class="dashboard-stat"><span class="dashboard-stat-icon"><i data-lucide="globe-2"></i></span><div><p>Published</p><strong id="dashboardPublishedWebsites">0</strong></div></article>
+                  <article class="dashboard-stat"><span class="dashboard-stat-icon"><i data-lucide="circle-plus"></i></span><div><p>Slots Available</p><strong id="dashboardSlotsAvailable">2</strong></div></article>
+                  <article class="dashboard-stat"><span class="dashboard-stat-icon"><i data-lucide="layout-template"></i></span><div><p>Designs Used</p><strong id="dashboardTemplatesUsed">0</strong></div></article>
+                </div>
+
+                <div class="dashboard-main-grid mt-6">
+                  <article class="dashboard-card dashboard-chart-card">
+                    <div class="dashboard-card-heading"><div><p class="dashboard-eyebrow">Website activity</p><h2>Websites created</h2></div><span class="dashboard-period">Last 6 months</span></div>
+                    <div id="dashboardChart" class="dashboard-chart" role="img" aria-label="Websites created during the last six months"></div>
+                  </article>
+
+                  <article class="dashboard-card">
+                    <div class="dashboard-card-heading"><div><p class="dashboard-eyebrow">Shortcuts</p><h2>Quick actions</h2></div></div>
+                    <div class="dashboard-actions">
+                      <button data-dashboard-route="get-started"><span><i data-lucide="rocket"></i></span><div><strong>Open Panel</strong><small>Start a custom website</small></div><i data-lucide="chevron-right"></i></button>
+                      <button data-dashboard-route="templates"><span><i data-lucide="layout-template"></i></span><div><strong>Browse Templates</strong><small>Choose a ready-made design</small></div><i data-lucide="chevron-right"></i></button>
+                      <button data-dashboard-route="my-websites"><span><i data-lucide="panels-top-left"></i></span><div><strong>My Websites</strong><small>Manage your published sites</small></div><i data-lucide="chevron-right"></i></button>
+                    </div>
+                  </article>
+                </div>
+
+                <article class="dashboard-card mt-6">
+                  <div class="dashboard-card-heading"><div><p class="dashboard-eyebrow">Your workspace</p><h2>Recent websites</h2></div><button class="dashboard-link" data-dashboard-route="my-websites">View all <i data-lucide="arrow-right"></i></button></div>
+                  <div id="dashboardRecentWebsites" class="dashboard-recent-list"></div>
+                </article>
+              </section>
+
+              <section class="app-panel" data-panel="get-started">
+                <div class="onboarding-card reveal-up">
+                  <img src="https://files.catbox.moe/tzunnr.png" alt="T1 Studio logo" class="mx-auto h-20 w-20 object-contain logo-pulse" />
+                  <p class="mt-6 text-sm font-medium text-primary">Welcome to T1 Studio</p>
+                  <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Customize Your Website</h1>
+                  <p class="mx-auto mt-3 max-w-xl text-sm leading-6 text-muted-foreground">Choose how you want to start. You can return here anytime from the sidebar.</p>
+                  <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+                    <button id="chooseTemplate" class="secondary-button h-11 px-5">Choose a Template <i data-lucide="layout-template" class="h-4 w-4"></i></button>
+                    <button id="customWebsite" class="primary-button h-11 px-5">Custom Website <i data-lucide="panels-top-left" class="h-4 w-4"></i></button>
+                    <button id="skipOnboarding" class="secondary-button h-11 px-5">Skip <i data-lucide="arrow-right" class="h-4 w-4"></i></button>
+                  </div>
+                </div>
+              </section>
+
+              <section class="app-panel" data-panel="templates">
+                <div><p class="text-sm text-muted-foreground">Website designs</p><h1 class="text-2xl font-semibold tracking-tight">Templates</h1><p class="mt-2 text-sm text-muted-foreground">Preview a design, then use it for your next published website.</p></div>
+                <div class="template-grid mt-6" data-template-gallery="app"></div>
+              </section>
+
+              <section class="app-panel" data-panel="my-websites"><div class="flex items-end justify-between gap-4"><div><p class="text-sm text-muted-foreground">Workspace</p><h1 class="text-2xl font-semibold tracking-tight">My Websites</h1><p class="mt-2 text-sm text-muted-foreground">Your saved websites appear here. Maximum: 2.</p></div><button id="newWebsiteButton" class="primary-button h-10 px-4">New Website <i data-lucide="plus" class="h-4 w-4"></i></button></div><div id="websiteGrid" class="mt-6 grid gap-4 sm:grid-cols-2"></div></section>
+
+              <section class="app-panel" data-panel="support">
+                <p class="text-sm text-muted-foreground">Help</p><h1 class="text-2xl font-semibold tracking-tight">Support Ticket</h1>
+                <div class="ticket-note mt-5"><i data-lucide="clock-3"></i><p>Admin responses may take a few hours. For a faster reply, kindly create a ticket in our <a href="https://discord.gg/t1software" target="_blank" rel="noopener">official Discord</a>.</p></div>
+                <div id="supportTicketArea" class="mt-6"></div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="websiteDialog" class="builder-dialog rounded-xl border bg-card p-0 text-foreground shadow-soft backdrop:bg-black/40">
+    <form id="websiteForm" class="w-[min(96vw,760px)] p-5 sm:p-7">
+      <div class="flex items-start justify-between gap-4"><div><h2 id="dialogTitle" class="text-lg font-semibold">Create Custom Website</h2><p class="mt-1 text-sm text-muted-foreground">Build and publish a gang website on your local T1 Studio server.</p></div><button type="button" class="icon-button shrink-0" data-close-dialog><i data-lucide="x" class="h-4 w-4"></i></button></div>
+      <input type="hidden" id="websiteId" />
+      <input type="hidden" id="templateId" value="custom" />
+      <div id="selectedTemplateNote" class="selected-template-note mt-5"><i data-lucide="layout-template" class="h-4 w-4"></i><span>Template: Midnight Command</span></div>
+      <div class="mt-6 grid gap-5 sm:grid-cols-2">
+        <label id="gangNameField" class="form-field sm:col-span-2"><span>Gang Name</span><input id="gangName" maxlength="60" required placeholder="T1 GANG" class="uppercase-input" /></label>
+        <label class="form-field"><span>Logo Link</span><input id="logoLink" type="url" required placeholder="https://files.catbox.moe/..." /><small>Upload at <a href="https://catbox.moe/" target="_blank" rel="noopener">catbox.moe</a>, then paste the direct link.</small></label>
+        <label class="form-field"><span>Banner</span><input id="bannerLink" type="url" required placeholder="https://files.catbox.moe/..." /><small>Upload at <a href="https://catbox.moe/" target="_blank" rel="noopener">catbox.moe</a>, then paste the direct link.</small></label>
+        <label id="themeColorField" class="form-field sm:col-span-2"><span>Theme Color</span><div class="color-row"><input id="themeColor" type="color" value="#2563eb" /><output id="themeColorValue">#2563EB</output></div></label>
+      </div>
+      <div class="mt-7 grid gap-5 sm:grid-cols-2">
+        <section class="rank-card"><div class="rank-head"><h3>Patrona</h3><span>Max 2</span></div><div id="patronaMembers" class="member-list"></div><button type="button" class="add-member" data-add-rank="patrona">+ Add more</button></section>
+        <section class="rank-card"><div class="rank-head"><h3>OG</h3><span>Max 4</span></div><div id="ogMembers" class="member-list"></div><button type="button" class="add-member" data-add-rank="og">+ Add more</button></section>
+        <section class="rank-card sm:col-span-2"><div class="rank-head"><h3>Prospects</h3><span>Max 10</span></div><div id="prospectsMembers" class="member-list grid gap-2 sm:grid-cols-2"></div><button type="button" class="add-member" data-add-rank="prospects">+ Add more</button></section>
+      </div>
+      <p class="mt-5 rounded-md border bg-muted/50 px-3 py-2 text-xs text-muted-foreground">Note: More ranks and members are coming soon. Every Discord ID must belong to a member of the T1 Software server.</p>
+      <div class="mt-6 flex flex-col-reverse justify-end gap-2 sm:flex-row"><button type="button" class="secondary-button h-10 px-4" data-close-dialog>Cancel</button><button type="submit" class="primary-button h-10 px-4">Save &amp; Publish</button></div>
+      <p id="formMessage" class="mt-3 text-sm text-muted-foreground"></p>
+    </form>
+  </dialog>
+
+
+  <dialog id="templatePreviewDialog" class="template-preview-dialog rounded-2xl border bg-card p-0 text-foreground shadow-soft backdrop:bg-black/60">
+    <div class="w-[min(96vw,980px)] p-4 sm:p-6">
+      <div class="mb-4 flex items-start justify-between gap-4"><div><p class="text-xs font-semibold uppercase tracking-[.16em] text-primary">Template Preview</p><h2 id="templatePreviewTitle" class="mt-1 text-xl font-semibold"></h2></div><button type="button" class="icon-button" data-close-template-preview><i data-lucide="x" class="h-4 w-4"></i></button></div>
+      <div id="templatePreviewCanvas"></div>
+      <div class="mt-5 flex justify-end gap-2"><button type="button" class="secondary-button h-10 px-4" data-close-template-preview>Close</button><button id="usePreviewTemplate" type="button" class="primary-button h-10 px-4">Use this template <i data-lucide="arrow-right" class="h-4 w-4"></i></button></div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
